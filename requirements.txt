@@ -1,10 +1,5 @@
-requirements = """streamlit
+streamlit
 ultralytics
 torch
 pillow
 pandas
-"""
-
-(PROJECT / "requirements.txt").write_text(requirements)
-
-print("Requirements created!")
